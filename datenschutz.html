@@ -33,8 +33,9 @@
   <div class="card">
     <ul>
       <li>AI Studio ist eine private Software, die nur auf dem eigenen Rechner des Verantwortlichen läuft und nur vom Verantwortlichen selbst benutzt wird.</li>
-      <li>AI Studio erhält von Google nur das Recht, Videos auf den eigenen YouTube-Kanal hochzuladen (<code>youtube.upload</code>).</li>
-      <li>Die Zugangsdaten von Google werden nur auf diesem Rechner gespeichert, nicht weitergegeben, nicht verkauft und nicht für Werbung oder zum Trainieren von KI-Modellen verwendet.</li>
+      <li>AI Studio erhält von Google (YouTube), TikTok und Instagram nur die Rechte, die zum Hochladen eigener Videos auf die eigenen Konten nötig sind.</li>
+      <li>Die Zugangsdaten werden nur auf diesem Rechner gespeichert, nicht weitergegeben, nicht verkauft und nicht für Werbung oder zum Trainieren von KI-Modellen verwendet.</li>
+      <li>Löschen: „Verbindung trennen“ in AI Studio entfernt alle gespeicherten Zugangsdaten sofort (siehe <a href="#loeschung">Datenlöschung</a>).</li>
       <li>Diese Website setzt keine Cookies, nutzt kein Tracking und lädt keine Schriften oder Skripte von anderen Anbietern.</li>
     </ul>
   </div>
@@ -55,10 +56,34 @@
   <h3>Löschung und Widerruf</h3>
   <p>„Verbindung trennen“ in AI Studio löscht die Tokens auf dem Rechner und widerruft den Zugriff bei Google. Der Zugriff lässt sich außerdem jederzeit in den Google-Kontoeinstellungen unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen.</p>
 
-  <h2>4. Diese Website</h2>
+  <h2>4. AI Studio und TikTok</h2>
+  <h3>Welche Daten AI Studio von TikTok erhält</h3>
+  <p>Nach der Anmeldung über TikTok Login Kit (OAuth 2.0) erhält AI Studio ein Zugangstoken und ein Aktualisierungstoken für das TikTok-Konto des Verantwortlichen. Angefragt werden nur <code>user.info.basic</code> (Konto-ID und Anzeigename, damit AI Studio anzeigen kann, welches Konto verbunden ist) und <code>video.upload</code> (Videos als Entwurf hochladen). AI Studio ruft keine Follower, Videos, Nachrichten, Kommentare oder Statistiken ab.</p>
+  <h3>Nutzung, Speicherung, Weitergabe</h3>
+  <p>Die Tokens werden nur verwendet, um von AI Studio erstellte Videos als Entwurf in die TikTok-App des Verantwortlichen zu laden; veröffentlicht wird dort von Hand. Tokens, Konto-ID und Anzeigename liegen nur in einer Datei auf dem Rechner des Verantwortlichen und werden an niemanden weitergegeben. Für die hochgeladenen Inhalte gelten die <a href="https://www.tiktok.com/legal/terms-of-service">Nutzungsbedingungen</a> und die <a href="https://www.tiktok.com/legal/privacy-policy-eea">Datenschutzerklärung von TikTok</a>.</p>
+  <h3>Widerruf</h3>
+  <p>„Verbindung trennen“ in AI Studio löscht die gespeicherten Daten und widerruft den Zugriff bei TikTok. Außerdem lässt sich der Zugriff in der TikTok-App in den Einstellungen unter „Sicherheit“ bei den verbundenen Apps entfernen.</p>
+
+  <h2>5. AI Studio und Instagram (Meta)</h2>
+  <h3>Welche Daten AI Studio von Instagram erhält</h3>
+  <p>AI Studio nutzt ein Zugangstoken für das Instagram-Profikonto des Verantwortlichen, das dieser im Meta-Entwicklerportal selbst erzeugt. Benötigt werden nur <code>instagram_business_basic</code> (Konto-ID, Nutzername und Kontotyp) und <code>instagram_business_content_publish</code> (Reels veröffentlichen). AI Studio ruft keine Follower, Nachrichten, Kommentare oder Statistiken ab; abgefragt werden nur der Link zum veröffentlichten Reel und das Upload-Kontingent.</p>
+  <h3>Nutzung, Speicherung, Weitergabe</h3>
+  <p>Das Token wird nur verwendet, um von AI Studio erstellte Videos als Reel auf dem eigenen Instagram-Konto zu veröffentlichen. Token, Konto-ID und Nutzername liegen nur in einer Datei auf dem Rechner des Verantwortlichen und werden an niemanden weitergegeben. Für die hochgeladenen Inhalte gelten die <a href="https://help.instagram.com/581066165581870">Nutzungsbedingungen von Instagram</a> und die <a href="https://privacycenter.instagram.com/policy">Datenschutzrichtlinie von Instagram</a>.</p>
+  <h3>Widerruf</h3>
+  <p>„Verbindung trennen“ in AI Studio löscht das gespeicherte Token sofort. Außerdem lässt sich der Zugriff in Instagram unter Einstellungen → „Website-Berechtigungen“ → „Apps und Websites“ entfernen.</p>
+
+  <h2 id="loeschung">6. Datenlöschung</h2>
+  <p>Alle Daten, die AI Studio von Google, TikTok oder Instagram erhält, liegen ausschließlich auf dem Rechner des Verantwortlichen. So werden sie gelöscht:</p>
+  <ol>
+    <li>In AI Studio unter „Idle-Modus“ bei der jeweiligen Plattform auf „Verbindung trennen“ klicken. Damit werden Tokens und Kontodaten sofort gelöscht; bei Google und TikTok wird der Zugriff zusätzlich widerrufen.</li>
+    <li>Alternativ den Zugriff direkt bei der Plattform entfernen (siehe „Widerruf“ in den Abschnitten oben). AI Studio kann danach nichts mehr hochladen.</li>
+    <li>Für eine Löschbestätigung oder Fragen genügt eine E-Mail an <a href="mailto:RheinPixelStudio@proton.me">RheinPixelStudio@proton.me</a>. Die Antwort kommt innerhalb von 30 Tagen.</li>
+  </ol>
+
+  <h2>7. Diese Website</h2>
   <p>Diese Website wird von GitHub Pages bereitgestellt (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie IP-Adresse, Zeitpunkt des Aufrufs und Browser-Angaben, um die Seite auszuliefern und vor Missbrauch zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren Bereitstellung). Dabei können Daten in die USA übermittelt werden; Einzelheiten, auch zur Grundlage der Übermittlung, stehen in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Der Verantwortliche selbst erhebt auf dieser Website keine Daten.</p>
 
-  <h2>5. Ihre Rechte</h2>
+  <h2>8. Ihre Rechte</h2>
   <p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO). Für Anfragen genügt eine E-Mail an <a href="mailto:RheinPixelStudio@proton.me">RheinPixelStudio@proton.me</a>.</p>
 
   <hr>
@@ -77,6 +102,15 @@
     <p><strong>Data sharing:</strong> Data received from Google is not shared with anyone, not sold, not used for advertising and not used to train AI models. AI Studio's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
     <p><strong>Deletion and revocation:</strong> “Verbindung trennen” (disconnect) in AI Studio deletes the tokens and revokes access at Google. Access can also be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 
+    <h2>AI Studio and TikTok</h2>
+    <p>After signing in with TikTok Login Kit, AI Studio receives an access token and a refresh token for the operator's own TikTok account. Only the scopes <code>user.info.basic</code> (account ID and display name, to show which account is connected) and <code>video.upload</code> (upload videos as drafts) are requested. AI Studio does not access followers, videos, messages, comments or analytics. The tokens are used only to send videos created by AI Studio to the operator's TikTok inbox as drafts; they are stored only on the operator's computer and never shared. “Verbindung trennen” (disconnect) deletes them and revokes access; access can also be removed in the TikTok app's security settings.</p>
+
+    <h2>AI Studio and Instagram (Meta)</h2>
+    <p>AI Studio uses an access token for the operator's own Instagram professional account, generated by the operator in the Meta developer portal, with the permissions <code>instagram_business_basic</code> (account ID, username, account type) and <code>instagram_business_content_publish</code> (publish Reels). AI Studio does not access followers, messages, comments or insights; it only reads the permalink of a published Reel and the publishing quota. The token is stored only on the operator's computer and never shared. “Verbindung trennen” (disconnect) deletes it; access can also be removed in Instagram under Settings → Website permissions → Apps and websites.</p>
+
+    <h2 id="deletion">Data deletion</h2>
+    <p>All data AI Studio receives from Google, TikTok or Instagram is stored only on the operator's computer. To delete it, click “Verbindung trennen” (disconnect) for the platform in AI Studio, which deletes all stored tokens and account data immediately, or remove the app's access in the platform's settings. For a deletion confirmation or questions, email <a href="mailto:RheinPixelStudio@proton.me">RheinPixelStudio@proton.me</a>; you will receive a reply within 30 days.</p>
+
     <h2>This website</h2>
     <p>This website is hosted by GitHub Pages (GitHub, Inc., USA). GitHub processes technically necessary data such as IP address, time of access and browser information to deliver the page and protect it from abuse (Art. 6(1)(f) GDPR); see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. The operator does not collect any data on this website and uses no cookies or tracking.</p>
 
@@ -86,6 +120,8 @@
 
   <footer>
     <a href="index.html">Startseite</a>
+    <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
+    <a href="#loeschung">Datenlöschung</a>
     <a href="index.html#kontakt">Kontakt</a>
   </footer>
 </main>
